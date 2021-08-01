@@ -91,10 +91,8 @@ processResources {
 
 // Example for how to get properties into the manifest for reading by the runtime..
 jar {
-    from('/') {
-        include 'LICENSE_CODE'
-        include 'LICENSE_ASSETS'
-    }
+    from('LICENSE_CODE')
+    from('LICENSE_ASSETS')
 
     manifest {
         attributes([
