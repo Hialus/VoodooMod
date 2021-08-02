@@ -16,12 +16,6 @@
         ]
       }
     },
-    "entered_water": {
-      "trigger": "minecraft:enter_block",
-      "conditions": {
-        "block": "minecraft:water"
-      }
-    },
     "has_the_recipe": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
@@ -32,7 +26,6 @@
   "requirements": [
     [
       "has_blank_poppet",
-      "entered_water",
       "has_the_recipe"
     ]
   ]
